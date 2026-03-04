@@ -1,2 +1,2 @@
-# CIFAR10-Image-Classification-MLP-CNN
-Implementation and comparison of MLP and CNN models for CIFAR-10 image classification[cite: 131, 142].
+# CIFAR10-Image-Classification-Challenge
+A comparative study of MLP, CNN, and Random Forest models for image classification using the CIFAR-10 dataset.
